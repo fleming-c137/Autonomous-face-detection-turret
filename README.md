@@ -7,7 +7,7 @@ This repository holds the source code for the final-year project *Development of
 | | |
 |---|---|
 | Authors | Fleming Olabisi Airunugba, Jerome Idoko Onoja |
-| Contributor | David Prince Hope (programming support: PID tuning and control logic) |
+| Contributor | David Prince Hope (Software and Hardware support) |
 | Supervisor | Dr. Ameer Mohammed |
 | Institution | Department of Mechatronics Engineering, Faculty of Air Engineering, AFIT Kaduna |
 | Status | Completed prototype, July 2025 |
