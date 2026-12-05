@@ -138,4 +138,4 @@ Airunugba, F. O., and Onoja, J. I. (2025). *Development of an Autonomous Turret 
 
 ## Acknowledgements
 
-The project was supervised by Dr. Ameer Mohammed. David Prince Hope assisted with programming, in particular the PID tuning and parts of the control logic. The camera streaming firmware is based on the ESP32 CameraWebServer example by Espressif Systems; `app_httpd.cpp` is licensed by Espressif under the Apache License 2.0. Face detection uses Google MediaPipe.
+The project was supervised by Dr. Ameer Mohammed. David Prince Hope assisted with programming, in particular with the PID tuning and parts of the control logic. The camera streaming firmware is based on the ESP32 CameraWebServer example by Espressif Systems; `app_httpd.cpp` is licensed by Espressif under the Apache License 2.0. Face detection uses Google MediaPipe.
